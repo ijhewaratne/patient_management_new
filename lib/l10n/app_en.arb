@@ -1,0 +1,22 @@
+{
+  "@@locale": "en",
+  "appTitle": "MindRecord",
+  "lockScreenTitle": "Enter your PIN to continue",
+  "patientListTitle": "Patients",
+  "newPatient": "New Patient",
+  "sessionListTitle": "Sessions",
+  "newSession": "New Session",
+  "prescriptionTitle": "Prescription",
+  "settingsTitle": "Settings",
+  "saveChanges": "Save Changes",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "rxLabel": "Rp",
+  "signatureLabel": "Signature",
+  "dateLabel": "Date",
+  "patientLabel": "Patient",
+  "refNoLabel": "Ref. No.",
+  "dobLabel": "DOB",
+  "ageLabel": "Age",
+  "slmcLabel": "SLMC Reg. No."
+}

@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter --version)",
+      "Bash(flutter create *)",
+      "Bash(mv /Users/ishanthahewaratne/Documents/Quantum/patient_management_new/mindrecord/* /Users/ishanthahewaratne/Documents/Quantum/patient_management_new/)",
+      "Bash(mv /Users/ishanthahewaratne/Documents/Quantum/patient_management_new/mindrecord/.* /Users/ishanthahewaratne/Documents/Quantum/patient_management_new/)",
+      "Bash(rmdir /Users/ishanthahewaratne/Documents/Quantum/patient_management_new/mindrecord)",
+      "Bash(flutter pub *)",
+      "Bash(dart run *)",
+      "Bash(flutter analyze *)",
+      "Bash(flutter gen-l10n *)",
+      "Bash(grep -v \"^Analyzing\\\\|^$\")",
+      "Bash(find ~/.pub-cache/hosted/pub.dev/sqlcipher_flutter_libs-0.7.0+eol -name \"*.dart\" | head -20 2>&1)",
+      "Read(//Users/ishanthahewaratne/.pub-cache/hosted/pub.dev/sqlcipher_flutter_libs-0.7.0+eol/**)",
+      "Bash(find ~/.pub-cache/hosted/pub.dev/sqlite3-2.9.4 -name \"*.dart\" | grep -i cipher | head -10 2>&1; find ~/.pub-cache/hosted/pub.dev/sqlite3_flutter_libs-* -name \"*.dart\" 2>/dev/null | head -5)",
+      "Read(//Users/ishanthahewaratne/.pub-cache/hosted/pub.dev/sqlite3-2.9.4/**)",
+      "Read(//Users/ishanthahewaratne/.pub-cache/hosted/pub.dev/**)",
+      "Bash(curl -s \"https://pub.dev/api/packages/sqlite3_flutter_libs\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); versions=[v['version'] for v in d.get\\('versions',[]\\)[-5:]]; print\\(versions\\)\")"
+    ]
+  }
+}

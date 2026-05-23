@@ -1,0 +1,22 @@
+{
+  "@@locale": "si",
+  "appTitle": "MindRecord",
+  "lockScreenTitle": "ඔබගේ PIN ඇතුළු කරන්න",
+  "patientListTitle": "රෝගීන්",
+  "newPatient": "නව රෝගී",
+  "sessionListTitle": "සැසි",
+  "newSession": "නව සැසිය",
+  "prescriptionTitle": "බෙහෙත් වට්ටෝරුව",
+  "settingsTitle": "සැකසීම්",
+  "saveChanges": "වෙනස්කම් සුරකින්න",
+  "cancel": "අවලංගු කරන්න",
+  "confirm": "තහවුරු කරන්න",
+  "rxLabel": "Rp",
+  "signatureLabel": "අත්සන",
+  "dateLabel": "දිනය",
+  "patientLabel": "රෝගී",
+  "refNoLabel": "යොමු අංකය",
+  "dobLabel": "උපන් දිනය",
+  "ageLabel": "වයස",
+  "slmcLabel": "SLMC ලේකම් අංකය"
+}
